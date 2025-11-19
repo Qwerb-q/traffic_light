@@ -1,0 +1,23 @@
+# Build directories
+bin/
+obj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Build artifacts
+*.dll
+*.exe
+*.pdb
+*.cache
+*.log
+
+# NuGet
+*.nupkg
+packages/
+project.lock.json
+
+# Others
+*.DS_Store
